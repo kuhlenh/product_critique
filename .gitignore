@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary critique outputs during testing
+# (Uncomment if you don't want to commit test critiques)
+# critique-*.md
