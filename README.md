@@ -16,13 +16,13 @@ This skill analyzes strategy documents, positioning documents, and business writ
 
 ```bash
 cd your-project
-git clone https://github.com/kasey-uhlenhuth_data/product_critique.git .claude/skills/product-critique
+git clone https://github.com/kuhlenh/product_critique.git .claude/skills/product-critique
 ```
 
 ### Option 2: Clone to personal skills directory
 
 ```bash
-git clone https://github.com/kasey-uhlenhuth_data/product_critique.git ~/.claude/skills/product-critique
+git clone https://github.com/kuhlenh/product_critique.git ~/.claude/skills/product-critique
 ```
 
 After installation, **restart Claude Code** to load the skill.
